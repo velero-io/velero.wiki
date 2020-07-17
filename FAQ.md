@@ -1,5 +1,13 @@
 # Backups
 
+_Q: How does Velero handle multiple backups schedules at the same time? Does it start them concurrently or queue them?_
+
+A: Velero queues them. We are starting work on making the process of backing up and restoring concurrent. This work can be tracked here: https://github.com/vmware-tanzu/velero/issues/487.
+
+_Q: Does Velero allow for zero RPO DR?_
+
+No. At best you can only restore from the latest existing backup. To accomplish 0 RPO, we would need to be watching for changes in resources and backing them up continuously. We can, however, deliver on constant RPO through the use of a schedule. Example: if some app can tolerate 1h worth of data loss, then they can backup every hour by creating a schedule.
+
 ## Selective backup/restore
 _Q: Does creating backups with a selector make a backup of the entire namespaces + contents?_
 
