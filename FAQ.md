@@ -35,7 +35,7 @@ A: restic itself will manage deduplication and making volume backups incremental
 
 # Plugins
 
-## AWs
+## AWS
 
 _Q: Hi--I'm using Velero v1.4.0  with the AWS plugin. After scheduled backups run, I'm getting this error for two volumes on the cluster:
 ConcurrentSnapshotLimitExceeded: Maximum allowed in-progress snapshots for a single volume exceeded._
