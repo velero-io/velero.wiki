@@ -6,7 +6,7 @@ A: Velero queues them. We are starting work on making the process of backing up 
 
 _Q: Does Velero allow for zero RPO DR?_
 
-No. At best you can only restore from the latest existing backup. To accomplish 0 RPO, we would need to be watching for changes in resources and backing them up continuously. We can, however, deliver on constant RPO through the use of a schedule. Example: if some app can tolerate 1h worth of data loss, then they can backup every hour by creating a schedule.
+No. At best you can only restore from the latest existing backup. To accomplish 0 RPO, we would need to be watching for changes in resources and backing them up continuously.
 
 ## Selective backup/restore
 _Q: Does creating backups with a selector make a backup of the entire namespaces + contents?_
