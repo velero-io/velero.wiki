@@ -1,14 +1,14 @@
 # Backups
 
-_Q: How does Velero handle multiple backups schedules at the same time? Does it start them concurrently or queue them?_
+**_Q: How does Velero handle multiple backups schedules at the same time? Does it start them concurrently or queue them?_**
 
 A: Velero queues them. We are starting work on making the process of backing up and restoring concurrent. This work can be tracked here: https://github.com/vmware-tanzu/velero/issues/487.
 
-_Q: Does Velero allow for zero RPO DR?_
+**_Q: Does Velero allow for zero RPO DR?_**
 
 No. At best you can only restore from the latest existing backup. To accomplish 0 RPO, we would need to be watching for changes in resources and backing them up continuously.
 
-_Q: When is it appropriate to use Velero instead of etcd's built in backup/restore?_
+**_Q: When is it appropriate to use Velero instead of etcd's built in backup/restore?_**
 
 A: Etcd's backup/restore tooling is good for recovering from data loss in a single etcd cluster. For
 example, it is a good idea to take a backup of etcd prior to upgrading etcd itself. For more
@@ -26,13 +26,13 @@ Examples of cases where Velero is useful:
 * backing up Kubernetes resources that are stored across multiple etcd clusters (for example if you
   run a custom apiserver)
 
-_Q: Will Velero restore my Kubernetes resources exactly the way they were before?_
+**_Q: Will Velero restore my Kubernetes resources exactly the way they were before?_**
 
 A: Yes, with some exceptions. For example, when Velero restores pods it deletes the `nodeName` from the
 pod so that it can be scheduled onto a new node. You can see some more examples of the differences
 in [pod_action.go](https://github.com/vmware-tanzu/velero/blob/main/pkg/restore/pod_action.go)
 
-_Q: I'm using Velero in multiple clusters. Should I use the same bucket to store all of my backups?_
+**_Q: I'm using Velero in multiple clusters. Should I use the same bucket to store all of my backups?_**
 
 A: We **strongly** recommend that each Velero instance use a distinct bucket/prefix combination to store backups.
 Having multiple Velero instances write backups to the same  bucket/prefix combination can lead to numerous 
@@ -53,27 +53,27 @@ or overwritten.
 
 
 ## Selective backup/restore
-_Q: Does creating backups with a selector make a backup of the entire namespaces + contents?_
+**_Q: Does creating backups with a selector make a backup of the entire namespaces + contents?_**
 
 A: If you're using a selector, it will only include the items that match the selector. If those items get passed to plugins that return additional items, those items get included too. If you want to get the full namespace, I would suggest using `--include-namespaces`
 
 ## Atomic backups
 
-_Does Velero handle backups atomically?_
+**_Does Velero handle backups atomically?_**
 
 A: Cluster backups are not strictly atomic. If Kubernetes objects are being created or edited at the time of backup, they might not be included in the backup. The odds of capturing inconsistent information are low, but it is possible. See [how Velero works](https://velero.io/docs/master/how-velero-works/#on-demand-backups) for more info.
 
-_Q: Does Velero handle coordinated/atomic snapshots of n number of PVs that backs a clustered resource (ie: statefulset for a DB)?_
+**_Q: Does Velero handle coordinated/atomic snapshots of n number of PVs that backs a clustered resource (ie: statefulset for a DB)?_**
 
 A: Not yet. We are having a discussion about this on this issue: https://github.com/vmware-tanzu/velero/issues/505.
 
-_Q: Is it possible to create an atomic backup using restic?_
+**_Q: Is it possible to create an atomic backup using restic?_**
 
 A: Not by default, you have to [fsFreeze](http://manpages.courier-mta.org/htmlman8/fsfreeze.8.html) with pre/post hook.
 
 # Restic
 
-_Q: Is there a way to make incremental backups using restic?_
+**_Q: Is there a way to make incremental backups using restic?_**
 
 A: restic itself will manage deduplication and making volume backups incremental, but Velero does not expose any configuration options to manage that behavior at the moment.
 
@@ -81,8 +81,8 @@ A: restic itself will manage deduplication and making volume backups incremental
 
 ## AWS
 
-_Q: Hi--I'm using Velero v1.4.0  with the AWS plugin. After scheduled backups run, I'm getting this error for two volumes on the cluster:
-ConcurrentSnapshotLimitExceeded: Maximum allowed in-progress snapshots for a single volume exceeded._
+**_Q: Hi--I'm using Velero v1.4.0  with the AWS plugin. After scheduled backups run, I'm getting this error for two volumes on the cluster:
+ConcurrentSnapshotLimitExceeded: Maximum allowed in-progress snapshots for a single volume exceeded._**
 
 A: If Velero triggers a persistent volume snapshot, it uses the storage provider API. In AWS, if a snapshot is triggered, the API function returns immediately, but the snapshot creating process might still be running in the background on AWS side.
 All AWS snapshots which are not finished yet get the label pending . You can only have 5 snapshots with this label at a time. The next one will run into the error you mentioned. So, in your case, you could lower the schedule frequency, to give the snapshots more time to finish on AWS side. You can find more details here, in section "Considerations": https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ebs-creating-snapshot.html
