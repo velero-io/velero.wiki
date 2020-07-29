@@ -2,7 +2,7 @@
 
 **_How do I run MinIO locally on my computer?_**
 
-This would be an alternative to setting up MinIO to run as a deployment in a Kubernetes cluster (we have instructions for that here: https://velero.io/docs/main/contributions/minio/).
+A: This would be an alternative to setting up MinIO to run as a deployment in a Kubernetes cluster (we have instructions for that here: https://velero.io/docs/main/contributions/minio/).
 
 Instructions to run standalone MinIO on Docker: https://docs.minio.io/docs/minio-docker-quickstart-guide
 
