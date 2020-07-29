@@ -1,0 +1,20 @@
+# MinIO
+
+**_How do I run MinIO locally on my computer?_**
+
+This would be an alternative to setting up MinIO to run as a deployment in a Kubernetes cluster (we have instructions for that here: https://velero.io/docs/main/contributions/minio/).
+
+Instructions to run standalone MinIO on Docker: https://docs.minio.io/docs/minio-docker-quickstart-guide
+
+To create a MinIO container with persistent storage for GNU/Linux and macOS:
+```
+❯ docker run -p 9000:9000 \
+    --name minio1 \
+    -v /private/mnt/data:/data \
+    -e "MINIO_ACCESS_KEY=minio" \
+    -e "MINIO_SECRET_KEY=minio123" \
+    minio/minio server /data
+```
+Note: you probably will need to create this directory structure and make sure it has write permission: `/private/mnt/data`. Here's some context for that: https://stackoverflow.com/questions/45122459/docker-mounts-denied-the-paths-are-not-shared-from-os-x-and-are-not-known/45123074.
+
+Once the command above runs successfully, you can ctrl exit out of that and going forward run `docker start/stop minio1` to bring the container up and down.
