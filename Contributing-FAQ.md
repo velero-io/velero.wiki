@@ -1,6 +1,6 @@
 # MinIO
 
-**_How do I run MinIO locally on my computer?_**
+**_How do I run MinIO locally (as a standalone) on my computer?_**
 
 A: This would be an alternative to setting up MinIO to run as a deployment in a Kubernetes cluster (we have instructions for that here: https://velero.io/docs/main/contributions/minio/).
 
@@ -18,3 +18,10 @@ To create a MinIO container with persistent storage for GNU/Linux and macOS:
 Note: you probably will need to create this directory structure and make sure it has write permission: `/private/mnt/data`. Here's some context for that: https://stackoverflow.com/questions/45122459/docker-mounts-denied-the-paths-are-not-shared-from-os-x-and-are-not-known/45123074.
 
 Once the command above runs successfully, you can ctrl exit out of that and going forward run `docker start/stop minio1` to bring the container up and down.
+
+**Connecting Velero to the standalone Minio:**
+
+When configuring a backup storage location, either via `velero install` or via `velero create backup-location`, the configuration should look like this:
+`--backup-location-config region=minio,s3ForcePathStyle="true",s3Url=http://192.168.2.49:9000`
+
+Note that the IP number needs to be IP of your machine (localhost will not work). You may get that address running `ipconfig getifaddr en0`.
