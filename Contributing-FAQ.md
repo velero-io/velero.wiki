@@ -19,7 +19,9 @@ Note: you probably will need to create this directory structure and make sure it
 
 Once the command above runs successfully, you can ctrl exit out of that and going forward run `docker start/stop minio1` to bring the container up and down.
 
-**Connecting Velero to the standalone Minio:**
+Whatever values you use above for `MINIO_ACCESS_KEY` and `MINIO_SECRET_KEY` are the credential values you will use to access this installation of MinIO.
+
+**Connecting Velero to the standalone MinIO:**
 
 When configuring a backup storage location, either via `velero install` or via `velero create backup-location`, the configuration should look like this:
 `--backup-location-config region=minio,s3ForcePathStyle="true",s3Url=http://192.168.2.49:9000`
