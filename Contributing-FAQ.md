@@ -1,6 +1,6 @@
 # MinIO
 
-**_How do I run MinIO locally (as a standalone) on my computer?_**
+**_How do I run MinIO locally on my computer (as a standalone as opposed to running it on a pod)?_**
 
 A: This would be an alternative to setting up MinIO to run as a deployment in a Kubernetes cluster (we have instructions for that here: https://velero.io/docs/main/contributions/minio/).
 
