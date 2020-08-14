@@ -26,4 +26,4 @@ Whatever values you use above for `MINIO_ACCESS_KEY` and `MINIO_SECRET_KEY` are 
 When configuring a backup storage location, either via `velero install` or via `velero create backup-location`, the configuration should look like this:
 `--backup-location-config region=minio,s3ForcePathStyle="true",s3Url=http://192.168.2.49:9000`
 
-Note that the IP number needs to be IP of your machine (localhost will not work). You may get that address running `ipconfig getifaddr en0`.
+Note that the IP number needs to be the IP address of your machine (localhost will not work). You may get that address running `ipconfig getifaddr en0`.
