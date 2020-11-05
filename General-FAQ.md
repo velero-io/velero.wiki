@@ -51,6 +51,17 @@ via the `--access-mode=ReadOnly` flag on the `velero backup-location create` com
 new backups are created from Cluster B in Cluster A's bucket/prefix, and no existing backups are deleted
 or overwritten.
 
+**_Q: We use K8s on prem. Is it possible to use Velero to backup an on prem K8s cluster to NFS or some other PV we have?_**
+
+A: Currently Velero can't write the Kubernetes YAML directly to a file system. You'd need an object storage API, like [MinIO](https://github.com/minio/minio), in front of it. You can see an example deployment using MinIO here: https://github.com/heptio/velero/blob/master/examples/minio/00-minio-deployment.yaml
+
+**_Q: Does velero need cluster-admin level access?_**
+
+A: This depends on what you're backing up. Velero needs cluster-admin access to get PVs or any other cluster-scoped objects. It needs read access for taking backups and write access for restores.
+
+**_Q: Can I use Velero to backup a cluster on GKE and then restore those resources on a cluster from a different provider_**
+
+A: Yes, with some limitations. https://velero.io/docs/latest/migration-case/ has some details. If you have persistent volume data to migrate, you need to use Velero’s restic integration to migrate it (https://velero.io/docs/latest/restic/). Also, if there are any provider-specific configurations (usually around storage/networking), you might have to modify those by hand or write plugins to modify them.
 
 ## Selective backup/restore
 **_Q: Does creating backups with a selector make a backup of the entire namespaces + contents?_**
@@ -76,6 +87,10 @@ A: Not by default, you have to [fsFreeze](http://manpages.courier-mta.org/htmlma
 **_Q: Is there a way to make incremental backups using restic?_**
 
 A: restic itself will manage deduplication and making volume backups incremental, but Velero does not expose any configuration options to manage that behavior at the moment.
+
+**_Q: Why does Velero/restic not support hostPath volumes?_**
+
+A: Velero’s restic daemonset uses a hostPath mount of `/var/lib/kubelet/pods` to get access to pods’ volume mounts. If a pod is using a hostPath mount, it won’t be mounted under that directory, so Velero isn’t able to access it.
 
 # Plugins
 
