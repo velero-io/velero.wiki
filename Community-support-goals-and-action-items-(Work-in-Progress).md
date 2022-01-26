@@ -8,7 +8,7 @@ Rough draft, to be discussed at Community Meeting on Jan 25
 1. Allow Velero devs to spend most of their time on feature development, not support
 
 # Action items:
-1. Wait 72 hours before responding to encourage users to reply to each other
+1. Wait 48 hours before responding to encourage users to reply to each other
 1. Respond to queries (after that 72 hours) as noted in 3 and 4. Note that respond doesn’t mean solve the issue. Respond means giving some help, pointing in the right direction, etc.
 1. Try to respond to all product and basic feature usage questions, filing docs issues for things that aren’t in the docs. (Might take a lot of time for an engineer who isn’t familiar, but opening a docs issue would save everyone time in the future).
 1. Complex setups that may have uncommon components - individual parts should be mentioned in the docs (for example, K3s support, backup of nfs mounts) and we should point to that, but the whole setup is not something we are responsible for and it is fine to say that we don’t know about uncommon components (like random storage providers or something).
