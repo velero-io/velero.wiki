@@ -1,1 +1,1 @@
-This is under construction - please check back in mid-January to see proper content.
+Welcome to the Velero wiki! See the sidebar for our current roadmap and other interesting docs.
