@@ -7,3 +7,4 @@ We are currently hashing out the data mover feature in Velero. This is a large f
 
 
 # What didn't work well:
+* Trying to schedule ad-hoc meetings on the fly. Too hard to get consensus on what works through slack.
