@@ -1,3 +1,5 @@
+WIP requirements doc: https://docs.google.com/document/d/12uL7oG19-9Tv5iG-P6PKghhWCh_JuF-v1R-FCxBj6vI/edit
+
 **All times listed are ET**
 
 ## Past recordings
