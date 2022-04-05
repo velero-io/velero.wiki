@@ -2,6 +2,7 @@
 Attendees: Eleanor, Abbie
 * No new docs issues to triage
 * Reviewed 1.9 roadmap items for docs need - pinged on the K8s channel for some questions, Abbie will follow up with devs for other issues.
+* Prioritized Documentation Project board issues
 
 # March 9
 Attendees: Eleanor, Abbie
