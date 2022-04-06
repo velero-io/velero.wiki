@@ -29,11 +29,11 @@ Access Passcode: 5tX^9yv7
 
 ## Upcoming meetings
 
-**Thursday, April 7th @ 8 AM ET**
+**Thursday, April 7th @ 8 AM ET** - CANCELLED
 
 **Monday, April 11th @ 8 PM ET**
 
-**Thursday, April 14th @ 8 AM ET**
+**Thursday, April 14th @ 8 AM ET** - Likely will be moved/cancelled
 
 Post in #velero-dev on the K8s slack if you want an invite.
 
