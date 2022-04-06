@@ -21,8 +21,13 @@ Meeting Recording:
 https://VMware.zoom.us/rec/share/RWyd_gNsltq_uBsTEd3-NRHn50JBcuSlRNMHKIEvXWLZC94aPcV-SstXW_-4SiI.UBc38rcDcaxegJBQ
 Access Passcode: 5+=jY*7u
 
-## Upcoming meetings
 **Tuesday, April 5th @ 8 PM ET**
+
+Meeting Recording:
+https://VMware.zoom.us/rec/share/mQA3Da9yBQPjLt0SvxsSiLIHpeeG2OmCj8DKHoRwYMMeuFgsIgec7pYO5I1Hu71K.e7RWNiXsGV6Gee2L
+Access Passcode: 5tX^9yv7
+
+## Upcoming meetings
 
 **Thursday, April 7th @ 8 AM ET**
 
