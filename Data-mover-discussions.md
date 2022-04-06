@@ -23,7 +23,7 @@ Access Passcode: 5+=jY*7u
 
 **Thursday, April 7th @ 8 AM**
 
-**Tuesday, April 12th @ 9 PM**
+**Monday, April 11th @ 8 PM**
 
 **Thursday, April 14th @ 8 AM**
 
