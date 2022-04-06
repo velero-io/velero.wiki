@@ -6,29 +6,29 @@ Post in #velero-dev on the K8s slack if you want an invite to upcoming meetings.
 **All times listed are ET**
 
 ## Past recordings
-**Tuesday, March 22nd @ 9 PM** (second half of Community Meeting video):
+**Tuesday, March 22nd @ 9 PM ET** (second half of Community Meeting video):
 https://youtu.be/qoJ1lRrhG-I
 
-**Tuesday, March 29th @ 8 PM:**
+**Tuesday, March 29th @ 8 PM ET:**
 
 Meeting Recording:
 https://VMware.zoom.us/rec/share/ySDGHapp4zELVkVM85YXVk1XI71CQoNG4XJJnjGhGinUaSxbM3w8qSL0q8PLdA.1zfKdw3ksZDyCxw-
 Access Passcode: ZD7@EPp4
 
-**Thursday, March 31st @ 8 AM**
+**Thursday, March 31st @ 8 AM ET**
 
 Meeting Recording:
 https://VMware.zoom.us/rec/share/RWyd_gNsltq_uBsTEd3-NRHn50JBcuSlRNMHKIEvXWLZC94aPcV-SstXW_-4SiI.UBc38rcDcaxegJBQ
 Access Passcode: 5+=jY*7u
 
 ## Upcoming meetings
-**Tuesday, April 5th @ 8 PM**
+**Tuesday, April 5th @ 8 PM ET**
 
-**Thursday, April 7th @ 8 AM**
+**Thursday, April 7th @ 8 AM ET**
 
-**Monday, April 11th @ 8 PM**
+**Monday, April 11th @ 8 PM ET**
 
-**Thursday, April 14th @ 8 AM**
+**Thursday, April 14th @ 8 AM ET**
 
 Post in #velero-dev on the K8s slack if you want an invite.
 
