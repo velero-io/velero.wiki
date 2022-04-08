@@ -18,7 +18,7 @@ Access Passcode: ZD7@EPp4
 **Thursday, March 31st @ 8 AM ET**
 
 Meeting Recording:
-https://VMware.zoom.us/rec/share/RWyd_gNsltq_uBsTEd3-NRHn50JBcuSlRNMHKIEvXWLZC94aPcV-SstXW_-4SiI.UBc38rcDcaxegJBQ
+https://VMware.zoom.us/rec/share/nLsSRosOXjhRhLaF0DTcTmLuAUJ9yNXeDfoSmM8mIeluJ-Ek0zNOL6yQayodq-QZ.WCl-KSl0TdrDvcvi
 Access Passcode: 5+=jY*7u
 
 **Tuesday, April 5th @ 8 PM ET**
