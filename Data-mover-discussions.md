@@ -26,11 +26,13 @@ Meeting Recording:
 https://VMware.zoom.us/rec/share/mQA3Da9yBQPjLt0SvxsSiLIHpeeG2OmCj8DKHoRwYMMeuFgsIgec7pYO5I1Hu71K.e7RWNiXsGV6Gee2L
 Access Passcode: 5tX^9yv7
 
-## Upcoming meetings
-
 **Thursday, April 7th @ 8 AM ET** - CANCELLED
 
 **Monday, April 11th @ 8 PM ET**
+
+Meeting Recording:
+https://VMware.zoom.us/rec/share/Gy1uSG9D4M_LeS_Y_1EcxYnaWcGeQKiupJSq7c-19MFs967hMyY-vUUUMiX5NF1H.Q9ZQztNlGXwXzQ4J
+Access Passcode: Gbzd?%y1
 
 **Thursday, April 14th @ 8 AM ET** - CANCELLED
 
