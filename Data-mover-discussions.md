@@ -36,6 +36,4 @@ Access Passcode: Gbzd?%y1
 
 **Thursday, April 14th @ 8 AM ET** - CANCELLED
 
-**We are moving to async feedback once an updated design is PRed.**
-
  
