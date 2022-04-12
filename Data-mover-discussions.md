@@ -2,7 +2,6 @@ WIP requirements doc: https://docs.google.com/document/d/12uL7oG19-9Tv5iG-P6PKgh
 
 Post in #velero-dev on the K8s slack if you want an invite to upcoming meetings.
 
-
 **All times listed are ET**
 
 ## Past recordings
@@ -33,8 +32,8 @@ Access Passcode: 5tX^9yv7
 
 **Monday, April 11th @ 8 PM ET**
 
-**Thursday, April 14th @ 8 AM ET** - Likely will be moved/cancelled
+**Thursday, April 14th @ 8 AM ET** - CANCELLED
 
-Post in #velero-dev on the K8s slack if you want an invite.
+**We are moving to async feedback once an updated design is PRed.**
 
  
